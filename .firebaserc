@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "host-27fc1",
+    "host": "host-27fc1"
+  },
+  "targets": {},
+  "etags": {}
+}
